@@ -1,0 +1,568 @@
+/* start global rules  */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "work sans", sans-serif;
+}
+
+.cont {
+    width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (min-width:1200px) {
+    .cont {
+        width: 1200px;
+    }
+}
+
+/* End Global Rules  */
+
+/*Start heading */
+header {
+    background-color: #ffffff;
+    border: 1px solid #E2E8f0;
+    border-radius: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 8px;
+}
+
+header img {
+    width: 70px;
+    height: 65px;
+    border-radius: 8px;
+}
+
+.cont .H1 {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 12px;
+    color: #1e3a8a;
+}
+
+.links {
+    width: 400px;
+}
+
+.links ul {
+    display: flex;
+    list-style: none;
+    gap: 27px;
+    margin: 0;
+    padding: 0px;
+    position: relative;
+}
+
+
+.links ul li a {
+    text-decoration: none;
+    color: #1e3a8a;
+    padding: 6px 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.links li:hover a {
+    font-weight: bold;
+    background-color: #e0f2fe;
+    color: #0077b6;
+}
+
+.call {
+    background-color: #0077b6;
+    border: 5px solid #0077b6;
+    border-radius: 10px;
+}
+
+.call a {
+    font-weight: bold;
+    text-decoration: none;
+    padding: 2px 8px;
+    list-style: none;
+    display: inline-block;
+    color: white;
+}
+
+@media(max-width:828px) {
+    header {
+        width: 125%;
+    }
+
+    header .cont {
+        flex-direction: column;
+        padding-bottom: 10px;
+    }
+
+    .links ul {
+        left: 20px;
+        justify-content: center;
+    }
+
+    .links ul li a {
+        font-size: 14px;
+    }
+
+    .call {
+        margin-top: 2px;
+    }
+}
+
+
+
+/* End heading */
+
+
+
+/* Start Landing  */
+.Landing .cont {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.cont .colone {
+    padding-top: 25%;
+    padding-left: 40px;
+}
+
+.Landing .cont .colone h1 {
+    padding-bottom: 20px;
+    font-size: 70px;
+    color: #1e3a8a;
+}
+
+.Landing .cont .colone p {
+    padding-bottom: 20px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.button a {
+    text-decoration: none;
+    color: white;
+    background-color: #1e3a8a;
+    border: 10px solid #1e3a8a;
+    border-radius: 20px;
+}
+
+.Landing .img img {
+    width: 100%;
+    height: 118%;
+    border-radius: 12%;
+}
+
+@media (max-width:828px) {
+    .Landing .cont {
+        grid-template-columns: 1fr;
+    }
+
+    .Landing .colone {
+        padding-top: 10%;
+        padding-left: 38px;
+    }
+
+    .colone h1 {
+        padding-bottom: 0;
+    }
+
+    .colone {
+        line-height: 1.5;
+    }
+
+    .colone .button {
+        padding-left: 34%;
+    }
+
+    .Landing .img {
+        order: -1;
+    }
+
+    .Landing .img img {
+        width: 100%;
+        height: 118%;
+        border-radius: 14%;
+
+    }
+
+    .Landing .cont .colone h1 {
+        padding-bottom: 0;
+        font-size: 40px;
+    }
+
+    .Landing .cont .colone p {
+        font-weight: bold;
+        line-height: 1.5;
+    }
+
+    .Landing .img {
+        margin-top: 20px;
+        width: 131%;
+    }
+
+}
+
+@media (min-width:829px)and (max-width:1109px) {
+    .Landing .img img {
+        height: 60%;
+        margin-top: 40%;
+    }
+
+
+}
+
+/* End Landing  */
+
+
+/* Start Sign-up  */
+
+.Sign-up .cont {
+    padding: 40px;
+    margin-top: 8%;
+    background-color: #eee;
+}
+
+.Sign-up .cont .Join-Ad h2 {
+    padding-top: 3%;
+    padding-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    color: #1e3a8a;
+}
+
+.Sign-up .cont .Join-Ad p {
+    text-align: center;
+    padding-bottom: 40px;
+    font-weight: 600;
+}
+
+form {
+    width: 450px;
+    display: flex;
+    justify-content: center;
+    background-color: #e2e8f0;
+    flex-direction: column;
+    padding-bottom: 56px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px;
+    border-top: 10px solid #0077b6;
+    border-bottom: 10px solid #0077b6;
+}
+
+.Sign-up .cont .text {
+    text-align: center;
+}
+
+.Sign-up .cont .text h3 {
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.Sign-up .cont .text p {
+    font-weight: 600;
+}
+
+input {
+    display: flex;
+    border: 2px solid #0077b6;
+    border-radius: 10px;
+    box-shadow: 0 0 6px 2px #0077b633;
+    height: 15%;
+    background-color: #f8fafc;
+    width: 50%;
+    margin: 5% 25% 6% 25%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+::placeholder {
+    color: black;
+    font-weight: bold;
+    padding-left: 5px;
+}
+
+select {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+    border: 2px solid #0077b6;
+    box-shadow: 0 0 6px 2px #0077b633;
+    font-weight: bold;
+    padding-left: 5px;
+    width: 50%;
+    margin: 0 25% 6% 25%;
+}
+
+.checkbox {
+    display: flex;
+    gap: 10px;
+    padding: 0 0 8% 27%;
+}
+
+.check {
+    width: auto;
+
+    margin: 0;
+}
+
+.checkbox label {
+    font-weight: bold;
+}
+
+.Sign {
+    color: white;
+    background-color: #0077b6;
+    border: 5px solid #0077b6;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 5px;
+    width: 50%;
+    margin-left: 25%;
+}
+
+.login {
+    text-align: center;
+    font-weight: 600;
+}
+
+@media(max-width:828px) {
+    .Sign-up .cont {
+        width: 125%;
+        padding-bottom: 30px;
+    }
+
+    form {
+        width: 350px
+    }
+}
+
+
+
+
+/* End Sign-up  */
+
+
+/* Start Our Doctors  */
+.Doctors .cont h2 {
+    padding-top: 3%;
+    padding-bottom: 10px;
+    text-align: center;
+    font-size: 30px;
+    color: #1e3a8a;
+}
+
+.Doctors .cont .card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card1,
+.card2,
+.card3 {
+    position: relative;
+    background-color: #eee;
+    border: 2px solid #0077b6;
+    box-shadow: 0 0 6px 2px #0077b633;
+    border-radius: 10px;
+    width: 344px;
+    height: 361px;
+    transform-style: preserve-3d;
+    transition: 0.6s;
+}
+
+.front,
+.back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.front {
+    text-align: center;
+    padding-top: 10%;
+}
+
+.Doctors .cont .front img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.Doctors .cont .front p {
+    font-weight: bold;
+    color: #1e3a8a;
+    font-size: 25px;
+}
+
+.info {
+    color: white;
+    background-color: #0077b6;
+    border: 5px solid #0077b6;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 5px;
+    width: 50%;
+    margin-bottom: 10px;
+}
+
+.back {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 30%;
+    transform: rotateY(180deg);
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.back h4 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    border-bottom: 2px solid #38bdf8;
+}
+
+.back p {
+    color: white;
+    font-weight: bold;
+
+}
+
+.back .Age {
+    background-color: #38bdf8;
+    border-radius: 20px;
+    padding: 5px 15px;
+
+}
+
+.back span {
+    display: block;
+    background-color: #38bdf8;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.yamen {
+    width: 60%;
+    margin-left: 17%;
+}
+
+.yazan {
+    width: 50%;
+    margin-left: 25%;
+}
+
+.yousef {
+    width: 65%;
+    margin-left: 15%;
+}
+
+
+.back p:first-child {
+    padding-bottom: 10px;
+}
+
+.back p:last-child {
+    font-size: 15px;
+}
+
+.card1 .back,
+.card2 .back,
+.card3 .back {
+    background-color: #1e3a8a;
+    border-radius: 10px;
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover {
+    transform: rotatey(180deg);
+}
+
+/* small  */
+@media (max-width:828px) {
+    .Doctors .cont h2 {
+        margin-left: 25%;
+    }
+
+    .Doctors .cont .card {
+        display: flex;
+        flex-direction: column;
+        margin-left: 30px;
+    }
+}
+
+
+@media (min-width:829px)and (max-width:1109px) {
+    .Doctors .cont .card {
+        display: flex;
+    }
+}
+
+
+
+/* End Our Doctors  */
+
+
+/* Start contact  */
+.contact {
+    text-align: center;
+    background-color: #eee;
+    padding-top: 2%;
+    margin-top: 2%;
+}
+
+.contact .cont h2 {
+    padding-bottom: 10px;
+    text-align: center;
+    font-size: 30px;
+    color: #1e3a8a;
+}
+
+.contact .cont a {
+    display: block;
+    padding-bottom: 20px;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.Call p,
+.copy {
+    font-weight: bold;
+
+}
+
+@media (max-width:828px) {
+    .contact {
+        width: 126%;
+    }
+}
+
+
+/* End contact  */
